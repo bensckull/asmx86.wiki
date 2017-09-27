@@ -20,6 +20,17 @@ sudo yum install git
 NB: pour Windows et Mac, le tuto s'arrête ici. Pour Linux également, ils existe des logiciels (tig, gitk,...) pour gérer git sans passser (ou presque) par les commandes expliquées dans la suite du tuto.  
 
 
+
+
+### Ajouter le repo et rediriger les push sur le repo commun
+
+```Bash
+git clone https://github.com/bensckull/asmx86
+cd asmx86
+git remote add upstream https://github.com/bensckull/asmx86.git
+git fetch upstream
+```
+
 ## Configuration (Linux)
 
 Quelques étapes de configuration vous seront nécessaire pour pouvoir utiliser Git tranquillement.
@@ -39,13 +50,6 @@ git config --global user.name "Votre nom/pseudo"
 git config --global user.email "Votre e-mail utilisé pour vous inscrire sur github"
 git config --global credential.helper cache
 git config --global credential.helper 'cache --timeout=3600' #garde le mot de passe en cache 3600s après authentification réussie, c'est plus pratique
-```
-
-### Ajouter le repo et rediriger les push sur le repo commun
-
-```Bash
-git remote add upstream https://github.com/bensckull/asmx86.git
-git fetch upstream
 ```
 
 ## Utilisation (pour Linux)
