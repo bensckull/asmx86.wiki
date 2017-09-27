@@ -44,7 +44,7 @@ git config --global credential.helper 'cache --timeout=3600' #garde le mot de pa
 ### Ajouter le repo et rediriger les push sur le repo commun
 
 ```Bash
-git remote add upstream https://github.com/El-gitano/L3-SPI20132014.git
+git remote add upstream https://github.com/bensckull/asmx86.git
 git fetch upstream
 ```
 
@@ -73,6 +73,6 @@ git commit -a
 git push
 ```
 
-#That's all
+# That's all
 
 
