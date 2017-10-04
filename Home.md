@@ -70,6 +70,23 @@ git pull
 ```Bash
 git commit -a
 ```
+/!\ si un message d'erreur de la forme :
+```Bash
+Fichiers non suivis:
+    nom_fichier_01
+    nom_fichier_02
+    nom_dossier/
+    ...
+```
+Ajouter les fichiers/dossiers à ajouter sur le repo au commit avec:
+```Bash
+git add nom_fichier_ou_dossier
+```
+si tout les fichiers/dossiers listés sont à ajouter:
+```Bash
+git add -A
+```
+
 **Fin rep**
 
 4.Pusher votre travail (Mettre à jour le repo)
