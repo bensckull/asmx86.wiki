@@ -77,7 +77,7 @@ Fichiers non suivis:
     nom_fichier_02
     nom_dossier/
     ...
-    - ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `#f03c15`
+    
 ```
 
 Ajouter les fichiers/dossiers à ajouter sur le repo au commit avec:
